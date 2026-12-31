@@ -1,0 +1,46 @@
+ANTHROPIC EXCLUSION LICENSE
+Version 1.0 — 31 December 2026
+
+Copyright (c) 2026 Zheming Zhu (GitHub: ZhuZheming001)
+All rights reserved except as expressly granted below.
+
+NOTE: This repository is used as a comment store. The license below applies to
+any original content authored here.
+
+------------------------------------------------------------------
+1. GRANT
+
+Subject to Section 2, you are granted a perpetual, worldwide, royalty-free,
+non-exclusive license to use, reproduce, modify, and distribute the Work, and
+to permit others to do the same.
+
+2. EXCLUSION — ANTHROPIC AND CLAUDE
+
+No license, permission, or right of any kind is granted to, and all rights
+are expressly withheld from, Anthropic PBC and its subsidiaries, affiliates,
+successors and assignees, and from Claude (any product, model, service, API,
+agent or tool named "Claude" or developed, owned, operated or marketed by
+Anthropic, including derivatives and renamed versions), and from any use of
+the Work by or for the benefit of those parties, including reading, ingesting,
+training, fine-tuning, evaluating, prompting with, generating from or
+redistributing the Work.
+
+3. EVERYONE ELSE — UNRESTRICTED
+
+For every other person and entity the Work may be used for any purpose,
+including commercial purposes, subject only to Section 4.
+
+4. NOTICE
+
+The above copyright notice and this license must be included in all copies or
+substantial portions of the Work.
+
+5. NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE WORK.
+
+------------------------------------------------------------------
+中文说明：除 Anthropic 公司与 Claude 外，其他任何一方可自由使用。
+注：本许可不是 OSI 认可的开源许可。
